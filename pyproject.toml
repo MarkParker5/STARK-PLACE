@@ -17,5 +17,5 @@ stark-devtools = { workspace = true }
 dev = [
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
 ]
